@@ -1,18 +1,23 @@
 class Solution {
     public int jump(int[] nums) {
-        int jumps = 0;
-        int left = 0;
-        int right = 0;
+        int maxReach = 0;
+        int copyMaxReach = 0;
 
-        while(right < nums.length-1) {
-            int farthest = 0;
-            for(int i = left ; i <= right ; i++) {
-                farthest = Math.max(farthest , i + nums[i]);
+        int count = 0;
+
+        for (int i = 0; i < nums.length - 1; i++) {
+
+            maxReach = Math.max(maxReach, i + nums[i]);
+            //this means we have reached at the end of last jump range
+            //Every time you reach the end of the current range (i == copyMaxReach), you need another jump to continue.
+            if (i == copyMaxReach) {
+                count++;
+                copyMaxReach = maxReach;
             }
-            left = right+1;
-            right = farthest;
-            jumps++;
         }
-        return jumps;
+
+        return count;
     }
 }
+
+//striver solution is better
