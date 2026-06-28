@@ -60,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0525-contiguous-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0525-contiguous-array) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
+## String
+|  |
+| ------- |
+| [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 <!---LeetCode Topics End-->
