@@ -22,6 +22,10 @@ class Solution {
         int leftH = height(root.left);
         int rightH = height(root.right);
 
+        if (Math.abs(leftH - rightH) > 1) {
+            return false;
+        }
+
         return Math.abs(leftH - rightH) <= 1 && isBalanced(root.left) && isBalanced(root.right);
     }
     private int height(TreeNode root) {
