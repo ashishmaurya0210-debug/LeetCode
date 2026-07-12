@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Binary Search
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
+| [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Two Pointers
 |  |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1046-last-stone-weight) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
+| [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 ## Quickselect
 |  |
 | ------- |
