@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
 | [0605-can-place-flowers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
@@ -258,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
