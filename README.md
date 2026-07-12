@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1046-last-stone-weight) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1672-richest-customer-wealth](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -267,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1046-last-stone-weight) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 ## Quickselect
