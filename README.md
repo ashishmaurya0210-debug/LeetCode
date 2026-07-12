@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Two Pointers
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1405-longest-happy-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1405-longest-happy-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2233-maximum-product-after-k-increments) |
 ## Quickselect
 |  |
