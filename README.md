@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0506-relative-ranks) |
 | [0525-contiguous-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0525-contiguous-array) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0198-house-robber) |
+| [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Tree
@@ -344,4 +346,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
