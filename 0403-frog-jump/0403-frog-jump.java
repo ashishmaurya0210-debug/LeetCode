@@ -32,7 +32,7 @@ class Solution {
     public boolean canCross(int[] stones) {
         HashMap<Integer , Integer> map = new HashMap<>();
 
-        dp = new Boolean[stones.length][stones.length+1];
+        dp = new Boolean[stones.length][stones.length];
 
         for(int i = 0 ; i < stones.length ; i++) {
             map.put(stones[i] , i);
