@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0403-frog-jump](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0213-house-robber-ii) |
 | [0403-frog-jump](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -363,10 +365,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 ## Graph Theory
 |  |
