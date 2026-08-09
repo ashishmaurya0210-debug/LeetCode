@@ -20,24 +20,26 @@ class Solution {
 
         return dp[i][sum] = picked || notPicked;
     }
-
     public boolean canPartition(int[] nums) {
-        int totSum = 0;
+        int totalSum = 0;
+
         for(int i = 0 ; i < nums.length ; i++) {
-            totSum += nums[i];
+            totalSum += nums[i];
         }
 
-        if(totSum % 2 != 0) {
+        if(totalSum % 2 != 0) {
             return false;
         }
 
-        int sum = totSum / 2;
+        int sum = totalSum / 2;
 
-        Boolean[][] dp = new Boolean[nums.length + 1][sum+1];
+        Boolean[][] dp = new Boolean[nums.length][sum+1];
         for(int i = 0 ; i < nums.length ; i++) {
             Arrays.fill(dp[i] , null);
         }
 
         return helper(nums , sum , nums.length-1 , dp);
+
+
     }
 }
