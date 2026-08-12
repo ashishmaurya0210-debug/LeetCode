@@ -1,15 +1,24 @@
 class Solution {
-    public int maxProfit(int[] prices) {
-        int maxProfit = 0;
-        int lowet = prices[0];
-
-        for(int i = 1 ; i < prices.length ; i++) {
-            if(lowet > prices[i]) {
-                lowet = prices[i];
-            }
-
-            maxProfit = Math.max(maxProfit , prices[i] - lowet);
+    public int profit(int[] prices , int lowest , int index , int maxProfit) {
+        if(index == prices.length-1) {
+            return maxProfit = Math.max(maxProfit , prices[index] - lowest);
         }
+
+        if(lowest > prices[index]) {
+            lowest = prices[index];
+        }
+
+        maxProfit = Math.max(maxProfit , prices[index] - lowest);
+
+        maxProfit = Math.max(maxProfit , profit(prices , lowest , index+1 , maxProfit));
+
         return maxProfit;
+    }
+    public int maxProfit(int[] prices) {
+        if(prices.length == 1) {
+            return 0;
+        }
+        
+        return profit(prices , prices[0] , 1 , 0);
     }
 }
