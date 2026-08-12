@@ -1,31 +1,33 @@
 class Solution {
-    public int profit(int[] prices , int lowest , int index , int maxProfit , int[] dp) {
-        if(index == prices.length-1) {
-            return maxProfit = Math.max(maxProfit , prices[index] - lowest);
-        }
-
-        if(lowest > prices[index]) {
-            lowest = prices[index];
-        }
-
-        if(dp[index] != -1) {
-            return dp[index];
-        }
-
-        maxProfit = Math.max(maxProfit , prices[index] - lowest);
-
-        maxProfit = Math.max(maxProfit , profit(prices , lowest , index+1 , maxProfit , dp));
-
-        return dp[index] = maxProfit;
-    }
-    public int maxProfit(int[] prices) {
-        if(prices.length == 1) {
+    private int profit(int[] prices , int i , int k , int[][] dp) {
+        if(i == prices.length) {
             return 0;
         }
-        
-        int[] dp = new int[prices.length+1];
-        Arrays.fill(dp , -1);
 
-        return profit(prices , prices[0] , 1 , 0 , dp);
+        if(k == 0) {
+            return 0;
+        }
+
+        if(dp[i][k] != -1) {
+            return dp[i][k];
+        }
+
+        if(k == 2) {
+            int buy1 = profit(prices , i+1 , k-1 , dp) - prices[i];
+            int skip1 = profit(prices , i+1 , k , dp);
+            return dp[i][k] = Math.max(buy1 , skip1);
+        } else {
+            int sell1 = profit(prices , i+1 , k-1 , dp) + prices[i];
+            int skip2 = profit(prices , i+1 , k , dp);
+            return dp[i][k] = Math.max(sell1 , skip2);
+        }
+    }
+    public int maxProfit(int[] prices) {
+        int k = 2;
+        int[][] dp = new int[prices.length+1][3];
+        for(int i = 0 ; i < prices.length ; i++) {
+            Arrays.fill(dp[i] , -1);
+        }
+        return profit(prices , 0 , k , dp);
     }
 }
