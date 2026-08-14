@@ -1,40 +1,36 @@
 class Solution {
-    private int helper(int[] cuts, int i, int j, int[][] dp) {
-        if(i > j) {
+    private int cut(int[] cuts , int left , int right , int[][] dp) {
+        if(left > right) {
             return 0;
         }
 
-        if(dp[i][j] != -1) {
-            return dp[i][j];
+        if(dp[left][right] != -1) {
+            return dp[left][right];
         }
 
         int min = Integer.MAX_VALUE;
-
-        for(int k = i; k <= j; k++) {
-            int cost = cuts[j + 1] - cuts[i - 1] + helper(cuts, i, k - 1, dp) + helper(cuts, k + 1, j, dp);
-            min = Math.min(min, cost);
+        for(int i = left ; i <= right ; i++) {
+            int cost = cuts[right+1] - cuts[left-1] + cut(cuts , left , i-1 , dp) + cut(cuts , i+1 , right , dp);
+            min = Math.min(min , cost);
         }
-
-        return dp[i][j] = min;
+        return dp[left][right] = min;
     }
-
     public int minCost(int n, int[] cuts) {
-        int[] arr = new int[cuts.length + 2];
-        arr[0] = 0;
-        arr[arr.length - 1] = n;
+        int[] nums = new int[cuts.length+2];
 
-        for(int i = 0; i < cuts.length; i++) {
-            arr[i + 1] = cuts[i];
+        nums[0] = 0;
+        nums[nums.length-1] = n;
+
+        for(int i = 0 ; i < cuts.length ; i++) {
+            nums[i+1] = cuts[i];
         }
 
-        Arrays.sort(arr);
+        Arrays.sort(nums);
 
-        int[][] dp = new int[arr.length][arr.length];
-
-        for(int i = 0; i < arr.length; i++) {
-            Arrays.fill(dp[i], -1);
+        int[][] dp = new int[nums.length+1][nums.length+1];
+        for(int i = 0 ; i < nums.length ; i++) {
+            Arrays.fill(dp[i] , -1);
         }
-
-        return helper(arr, 1, arr.length - 2, dp);
+        return cut(nums , 1 , nums.length-2 , dp);
     }
 }
