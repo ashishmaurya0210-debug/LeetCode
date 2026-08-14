@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
+| [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0506-relative-ranks) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0709-to-lower-case](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0403-frog-jump](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1143-longest-common-subsequence) |
@@ -393,11 +396,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
 ## Graph Theory
 |  |
