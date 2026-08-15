@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 ## Sorting
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0070-climbing-stairs) |
+| [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
