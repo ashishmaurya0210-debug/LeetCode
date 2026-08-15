@@ -1,13 +1,10 @@
 class Solution {
-    private boolean helper(int[] nums , int sum , int i , Boolean[][] dp) {
-        if(i < 0) {
-            if(sum == 0) {
-                return true;
-            }
-            return false;
+    private boolean helper(int[] nums , int i , int sum , Boolean[][] dp) {
+        if(sum == 0) {
+            return true;
         }
 
-        if(sum < 0) {
+        if(i < 0 || sum < 0) {
             return false;
         }
 
@@ -15,31 +12,26 @@ class Solution {
             return dp[i][sum];
         }
 
-        boolean picked = helper(nums , sum - nums[i] , i-1 , dp);
-        boolean notPicked = helper(nums , sum , i-1 , dp);
+        boolean pick = helper(nums , i-1 , sum - nums[i] , dp);
+        boolean notPick = helper(nums , i-1 , sum , dp);
 
-        return dp[i][sum] = picked || notPicked;
+        return dp[i][sum] = pick || notPick;
     }
-    public boolean canPartition(int[] nums) {
-        int totalSum = 0;
 
+    public boolean canPartition(int[] nums) {
+        int sum = 0;
         for(int i = 0 ; i < nums.length ; i++) {
-            totalSum += nums[i];
+            sum += nums[i];
         }
 
-        if(totalSum % 2 != 0) {
+        if(sum % 2 != 0) {
             return false;
         }
 
-        int sum = totalSum / 2;
-
-        Boolean[][] dp = new Boolean[nums.length][sum+1];
+        Boolean[][] dp = new Boolean[nums.length][sum/2+1];
         for(int i = 0 ; i < nums.length ; i++) {
             Arrays.fill(dp[i] , null);
         }
-
-        return helper(nums , sum , nums.length-1 , dp);
-
-
+        return helper(nums , nums.length-1 , sum/2 , dp);
     }
 }
