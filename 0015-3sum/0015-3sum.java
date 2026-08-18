@@ -9,7 +9,7 @@ class Solution {
                 continue;
             }
 
-            int num = nums[i];
+            int target = -nums[i];
 
             int left = i+1;
             int right = nums.length-1;
@@ -17,10 +17,10 @@ class Solution {
             while(left < right) {
                 int sum = nums[left] + nums[right];
 
-                if(num == -sum) {
+                if(sum == target) {
                     List<Integer> list = new ArrayList<>();
 
-                    list.add(num);
+                    list.add(nums[i]);
                     list.add(nums[left]);
                     list.add(nums[right]);
                     Oami.add(list);
@@ -35,7 +35,7 @@ class Solution {
                     while(left < right && nums[left] == nums[left-1]) {
                         left++;
                     }
-                } else if(sum < -num) {
+                } else if(sum < target) {
                     left++;
                 } else {
                     right--;
