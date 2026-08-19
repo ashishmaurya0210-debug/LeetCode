@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0222-count-complete-tree-nodes) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0222-count-complete-tree-nodes) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Depth-First Search
 |  |
@@ -482,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Simulation
 |  |
 | ------- |
@@ -499,4 +504,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
