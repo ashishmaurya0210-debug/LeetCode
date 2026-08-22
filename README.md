@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
+| [0904-fruit-into-baskets](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
+| [0904-fruit-into-baskets](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Divide and Conquer
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Dynamic Programming
 |  |
