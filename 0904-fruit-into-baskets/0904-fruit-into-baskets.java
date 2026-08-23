@@ -22,7 +22,7 @@ class Solution {
                 }
                 low++;
             }
-
+            //question want <= k elements
             maxLen = Math.max(maxLen , high - low + 1);
 
             high++;
