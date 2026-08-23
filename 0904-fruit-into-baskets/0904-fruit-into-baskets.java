@@ -20,13 +20,10 @@ class Solution {
                 if(map.get(currFruit) == 0) {
                     map.remove(currFruit);
                 }
-
                 low++;
             }
 
-            if(map.size() <= k) {
-                maxLen = Math.max(maxLen , high - low + 1);
-            }
+            maxLen = Math.max(maxLen , high - low + 1);
 
             high++;
         } 
