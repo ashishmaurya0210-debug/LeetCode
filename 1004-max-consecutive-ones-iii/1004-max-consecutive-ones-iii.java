@@ -13,13 +13,17 @@ class Solution {
                 zero++;
             }
 
-            while(zero > k) {
+            if(zero > k) {
                 if(nums[low] == 0) {
                     zero--;
                 }
                 low++;
             }
-            maxLen = Math.max(maxLen , high - low + 1);
+
+            if(zero <= k) {
+                maxLen = Math.max(maxLen , high - low + 1);
+            }
+            
             high++;
         }
         return maxLen;
