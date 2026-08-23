@@ -1,21 +1,21 @@
 class Solution {
-    private int maxKFruits(int[] fruits, int k) {
-        HashMap<Integer, Integer> map = new HashMap<>();
+    private int maxKFruits(int[] fruits , int k) {
+        HashMap<Integer , Integer> map = new HashMap<>();
 
         int low = 0;
         int high = 0;
 
-        int len = 0;
+        int maxLen = 1;
 
         while(high < fruits.length) {
-            int fruit = fruits[high];
+            int num = fruits[high];
 
-            map.put(fruit, map.getOrDefault(fruit, 0) + 1);
+            map.put(num , map.getOrDefault(num , 0) + 1);
 
             while(map.size() > k) {
                 int currFruit = fruits[low];
 
-                map.put(currFruit, map.get(currFruit) - 1);
+                map.put(currFruit , map.get(currFruit) - 1);
 
                 if(map.get(currFruit) == 0) {
                     map.remove(currFruit);
@@ -24,15 +24,16 @@ class Solution {
                 low++;
             }
 
-            len = Math.max(len, high - low + 1);
+            if(map.size() <= k) {
+                maxLen = Math.max(maxLen , high - low + 1);
+            }
 
             high++;
-        }
+        } 
 
-        return len;
+        return maxLen;
     }
-
     public int totalFruit(int[] fruits) {
-        return maxKFruits(fruits, 2);
+        return maxKFruits(fruits , 2);
     }
 }
