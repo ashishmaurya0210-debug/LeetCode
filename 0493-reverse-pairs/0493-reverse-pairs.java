@@ -1,4 +1,5 @@
 class Solution {
+
     private void merge(int[] nums , int low , int mid , int high) {
         int[] temp = new int[high - low + 1];
 
@@ -35,19 +36,21 @@ class Solution {
         }
     }
 
-    private int countPair(int[] nums , int low , int mid , int high) {
-        int right = mid+1;
+    private int countPairs(int[] nums , int low , int mid , int high) {
         int count = 0;
+        
+        int right = mid+1;
 
         for(int i = low ; i <= mid ; i++) {
             while(right <= high && (long)nums[i] > 2L * nums[right]) {
                 right++;
             }
-            count = count + (right - (mid + 1));
+
+            count += (right - (mid+1));
         }
+
         return count;
     }
-
     private int mergeSort(int[] nums , int low , int high) {
         int count = 0;
 
@@ -59,15 +62,14 @@ class Solution {
 
         count += mergeSort(nums , low , mid);
         count += mergeSort(nums , mid+1 , high);
-
-        count+= countPair(nums , low , mid , high);
+        
+        count += countPairs(nums , low , mid , high);
 
         merge(nums , low , mid , high);
 
         return count;
     }
-
     public int reversePairs(int[] nums) {
-        return mergeSort(nums , 0 , nums.length - 1);
+        return mergeSort(nums , 0 , nums.length-1);
     }
 }
