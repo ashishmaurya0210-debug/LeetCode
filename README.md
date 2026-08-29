@@ -339,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## String Matching
 |  |
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
+| [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
@@ -605,4 +608,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
