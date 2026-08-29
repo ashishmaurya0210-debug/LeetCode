@@ -15,7 +15,7 @@ class Solution {
         return grid[row][col] + count;
     }
     public int findMaxFish(int[][] grid) {
-        int max = 0;
+        int max = Integer.MIN_VALUE;
 
         boolean[][] visited = new boolean[grid.length][grid[0].length];
 
@@ -26,6 +26,11 @@ class Solution {
                 }
             }
         }
+
+        if(max == Integer.MIN_VALUE) {
+            return 0;
+        }
+        
         return max;
     }
 }
