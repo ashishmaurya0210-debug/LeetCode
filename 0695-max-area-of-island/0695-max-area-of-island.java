@@ -4,7 +4,7 @@ class Solution {
             return 0;
         }
 
-        int area = 1;
+        int area = 0;
 
         grid[row][col] = 0;
 
@@ -13,7 +13,7 @@ class Solution {
         area += dfs(grid , row , col + 1);
         area += dfs(grid , row , col - 1);
 
-        return area;  
+        return 1 + area;  
     }
 
     public int maxAreaOfIsland(int[][] grid) {
