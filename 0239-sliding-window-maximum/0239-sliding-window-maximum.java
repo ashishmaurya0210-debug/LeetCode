@@ -1,31 +1,38 @@
 class Solution {
+    class Pair {
+        int num;
+        int index;
+
+        Pair(int num , int index) {
+            this.num = num;
+            this.index = index;
+        }
+    }
+
     public int[] maxSlidingWindow(int[] nums, int k) {
-        int n = nums.length;
-        int[] ans = new int[n - k + 1];
+        PriorityQueue<Pair> pq = new PriorityQueue<>(
+            (a , b) -> b.num - a.num
+        );
 
-        PriorityQueue<Integer> pq = new PriorityQueue<>(
-                (a, b) -> Integer.compare(nums[b], nums[a])
-            );
-
-        int low = 0;
-        int high = 0;
+        int[] ans = new int[nums.length - k + 1];
         int index = 0;
 
-        while(high < n) {
-
-            pq.offer(high);
-
-            if(high - low + 1 == k) {
-                while(!pq.isEmpty() && pq.peek() < low) {
-                    pq.poll();
-                }
-                ans[index] = nums[pq.peek()];
-                index++;
-
-                low++;
-            }
-            high++;
+        for(int i = 0 ; i < k ; i++) {
+            pq.offer(new Pair(nums[i] , i));
         }
+
+        ans[index++] = pq.peek().num;
+
+        for(int i = k ; i < nums.length ; i++) {
+            pq.offer(new Pair(nums[i] , i));
+
+            while(pq.peek().index < i - k + 1) {
+                pq.poll();
+            }
+
+            ans[index++] = pq.peek().num;
+        }
+
         return ans;
     }
 }
