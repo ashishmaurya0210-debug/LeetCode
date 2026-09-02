@@ -436,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0707-design-linked-list](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0707-design-linked-list) |
 | [0933-number-of-recent-calls](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0933-number-of-recent-calls) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Stack
@@ -583,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0707-design-linked-list](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0707-design-linked-list) |
 ## Complete Knapsack
 |  |
 | ------- |
