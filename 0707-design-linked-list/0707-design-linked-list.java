@@ -2,10 +2,12 @@ class MyLinkedList {
     class Node {
         int val;
         Node next;
+        Node prev;
 
         Node(int val) {
             this.val = val;
             this.next = null;
+            this.prev = null;
         }
     }
 
@@ -47,6 +49,7 @@ class MyLinkedList {
         }
 
         newNode.next = head;
+        head.prev = newNode;
         head = newNode;
     }
     
@@ -60,6 +63,7 @@ class MyLinkedList {
         }
 
         tail.next = newNode;
+        newNode.prev = tail;
         tail = newNode;
     }
     
@@ -94,6 +98,13 @@ class MyLinkedList {
         }
 
         newNode.next = curr.next;
+        newNode.prev = curr;
+
+//correction
+        if(curr.next != null) {
+            curr.next.prev = newNode;
+        }
+
         curr.next = newNode;
 
         if(newNode.next == null) {
@@ -109,8 +120,10 @@ class MyLinkedList {
         if(index == 0) {
             head = head.next;
 
-            if(head == null) {
+            if (head == null) {
                 tail = null;
+            } else {
+                head.prev = null;
             }
 
             return;
@@ -129,11 +142,15 @@ class MyLinkedList {
         }
 
         //tail
-        if(curr.next == tail) {
+        Node deleteNode = curr.next;
+
+        curr.next = deleteNode.next;
+
+        if (deleteNode.next != null) {
+            deleteNode.next.prev = curr;
+        } else {
             tail = curr;
         }
-
-        curr.next = curr.next.next;
     }
 }
 
