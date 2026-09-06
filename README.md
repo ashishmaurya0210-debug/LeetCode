@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0225-implement-stack-using-queues](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0707-design-linked-list](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0707-design-linked-list) |
 | [0933-number-of-recent-calls](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0933-number-of-recent-calls) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0844-backspace-string-compare](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Monotonic Stack
@@ -646,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
