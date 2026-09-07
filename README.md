@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0643-maximum-average-subarray-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0724-find-pivot-index) |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [0682-baseball-game](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -623,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0844-backspace-string-compare) |
 ## Quicksort
 |  |
