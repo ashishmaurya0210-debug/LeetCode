@@ -14,10 +14,14 @@ class Solution {
         }
 
         StringBuilder sb = new StringBuilder();
-        while(!s.isEmpty()) {
-            sb.insert(0 , s.pop());
+        // while(!s.isEmpty()) {
+        //     sb.insert(0 , s.pop());
+        // }
+
+        while (!s.isEmpty()) {
+            sb.append(s.pop());
         }
 
-        return sb.toString();
+        return sb.reverse().toString();
     }
 }
