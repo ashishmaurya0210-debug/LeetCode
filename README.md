@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0502-ipo) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0322-coin-change) |
+| [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0474-ones-and-zeroes) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Depth-First Search
 |  |
@@ -573,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
+| [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
