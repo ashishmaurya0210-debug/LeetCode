@@ -1,5 +1,5 @@
 class Solution {
-    private int cs(int n , int[] dp) {
+    private int helper(int n , int[] dp) {
         if(n == 0) {
             return 1;
         }
@@ -12,12 +12,11 @@ class Solution {
             return dp[n];
         }
 
-        return dp[n] = cs(n-1 , dp) + cs(n - 2 , dp);
+        return dp[n] = helper(n-1 , dp) + helper(n-2 , dp);
     }
     public int climbStairs(int n) {
         int[] dp = new int[n+1];
         Arrays.fill(dp , -1);
-
-        return cs(n , dp);
+        return helper(n , dp);
     }
 }
