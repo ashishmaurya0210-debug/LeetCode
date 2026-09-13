@@ -29,10 +29,14 @@ class Solution {
             }
         }
 
-        // target not found
-        if(ans[0] == 0 && nums[0] != target) {
+        if(left != right) {
             return new int[]{-1, -1};
         }
+
+        // target not found
+        // if(ans[0] == 0 && nums[0] != target) {
+        //     return new int[]{-1, -1};
+        // }
 
         left = 0;
         right = nums.length - 1;
