@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
@@ -478,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0232-implement-queue-using-stacks) |
