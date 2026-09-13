@@ -1,49 +1,61 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-
-        int[] ans = {-1, -1};
-
         if(nums.length == 0) {
-            return ans;
+            return new int[]{-1, -1};
         }
+
+        int[] ans = new int[2];
 
         int left = 0;
         int right = nums.length - 1;
 
-        // first 
-        while(left < right) {
-
+        // left
+        while(left <= right) {
             int mid = left + (right - left) / 2;
 
-            if(nums[mid] >= target) {
+            if(nums[mid] == target) {
                 right = mid;
-            } else {
+
+                if(left == right) {
+                    ans[0] = left;
+                    break;
+                }
+            } 
+            else if(nums[mid] < target) {
                 left = mid + 1;
-            }
-        }
-
-        if(nums[left] != target) {
-            return ans;
-        }
-
-        ans[0] = left;
-
-        // last 
-        left = 0;
-        right = nums.length - 1;
-
-        while(left < right) {
-
-            int mid = left + (right - left + 1) / 2;
-
-            if(nums[mid] <= target) {
-                left = mid;
-            } else {
+            } 
+            else {
                 right = mid - 1;
             }
         }
 
-        ans[1] = right;
+        // target not found
+        if(ans[0] == 0 && nums[0] != target) {
+            return new int[]{-1, -1};
+        }
+
+        left = 0;
+        right = nums.length - 1;
+
+        // right
+        while(left <= right) {
+            int mid = left + (right - left + 1) / 2;
+
+            if(nums[mid] == target) {
+                left = mid;
+
+                if(left == right) {
+                    ans[1] = right;
+                    break;
+                }
+            } 
+            else if(nums[mid] > target) {
+                right = mid - 1;
+            } 
+            else {
+                left = mid + 1;
+            }
+        }
 
         return ans;
     }
