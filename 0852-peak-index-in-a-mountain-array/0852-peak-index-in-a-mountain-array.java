@@ -15,13 +15,14 @@ class Solution {
                     right = mid;
 
                     if(left == right) {
-                        return left;
+                        // return left;
+                        break;
                     }
                 } else {
                     left = mid + 1;
                 }
             }
         }
-        return 0;
+        return left;
     }
 }
