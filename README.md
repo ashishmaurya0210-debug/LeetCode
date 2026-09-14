@@ -288,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0070-climbing-stairs) |
+| [0223-rectangle-area](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0223-rectangle-area) |
 | [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0556-next-greater-element-iii) |
@@ -571,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0223-rectangle-area) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Radix Sort
 |  |
