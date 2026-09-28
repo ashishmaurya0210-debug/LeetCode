@@ -745,4 +745,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Concurrency
+|  |
+| ------- |
+| [1195-fizz-buzz-multithreaded](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1195-fizz-buzz-multithreaded) |
 <!---LeetCode Topics End-->
