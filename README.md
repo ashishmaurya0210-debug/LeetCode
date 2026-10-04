@@ -750,4 +750,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1195-fizz-buzz-multithreaded](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1195-fizz-buzz-multithreaded) |
 | [1226-the-dining-philosophers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1226-the-dining-philosophers) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
