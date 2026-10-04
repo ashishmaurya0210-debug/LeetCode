@@ -757,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1683-invalid-tweets) |
+| [1729-find-followers-count](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1965-employees-with-missing-information](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1965-employees-with-missing-information) |
 <!---LeetCode Topics End-->
