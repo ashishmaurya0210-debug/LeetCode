@@ -757,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1148-article-views-i) |
+| [1661-average-time-of-process-per-machine](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1741-find-total-time-spent-by-each-employee) |
