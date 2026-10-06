@@ -6,12 +6,10 @@ class Solution {
         for(int i = 0 ; i < nums.length ; i++) {
             int num = nums[i];
 
-            // FIX 1: Only handle the initialization when the stack is empty.
             if(s.isEmpty()) {
                 if (num > 0) {
                     s.push(num);
-                    // FIX 4: If we pushed the first positive number, check if negative numbers 
-                    // were queued up before it and pull one if needed.
+                    
                     if(!q.isEmpty() && ((q.peek() > 0 && s.peek() < 0) || (q.peek() < 0 && s.peek() > 0))) {
                         s.push(q.poll());
                     }
@@ -21,7 +19,6 @@ class Solution {
                 continue;
             }
 
-            // FIX 2: Replaced all instances of s.top() with s.peek()
             if(!s.isEmpty() && ((s.peek() > 0 && num > 0) || (s.peek() < 0 && num < 0))) {
                 q.offer(num);
                 continue;
@@ -38,7 +35,7 @@ class Solution {
         
         while(!s.isEmpty()) {
             nums[index] = s.pop();
-            index--; // FIX 3: Decrement the index to populate the array backwards
+            index--;
         }
 
         return nums;
