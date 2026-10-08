@@ -1,34 +1,31 @@
 class Solution {
-    private boolean helper(String s , int index , int count , Boolean[][] dp) {
-        if(count < 0) {
-            return false;
-        }
-
-        if(index == s.length()) {
-            return count == 0;
-        }
-
-        if(dp[index][count] != null) {
-            return dp[index][count];
-        }
-
-        char ch = s.charAt(index);
-
-        if(ch == '(') {
-            return helper(s , index + 1 , count + 1 , dp);
-        }
-
-        if(ch == ')') {
-            return helper(s , index + 1 , count - 1 , dp);
-        }
-
-        return dp[index][count] = helper(s , index + 1 , count + 1 , dp) || helper(s , index + 1 , count - 1 , dp) || helper(s , index + 1 , count , dp);
-    }
     public boolean checkValidString(String s) {
-        Boolean[][] dp = new Boolean[s.length()][s.length()];
+        int min = 0;
+        int max = 0;
+
         for(int i = 0 ; i < s.length() ; i++) {
-            Arrays.fill(dp[i] , null);
+            char ch = s.charAt(i);
+
+            if(ch == '(') {
+                min = min + 1;
+                max = max + 1;
+            } else if(ch == ')') {
+                min = min - 1;
+                max = max - 1;
+            } else {
+                min = min - 1;
+                max = max + 1;
+            }
+
+            if(min < 0) {
+                min = 0;
+            }
+
+            if(max < 0) {
+                return false;
+            }
         }
-        return helper(s , 0 , 0 , dp);
+
+        return min == 0;
     }
 }
