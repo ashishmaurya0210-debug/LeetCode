@@ -1,5 +1,5 @@
 class Solution {
-    public void helper(int[] nums , int index , int target , List<List<Integer>> Oami , List<Integer> list) {
+    private void helper(int[] nums , int index , int target , List<List<Integer>> Oami , List<Integer> list) {
         if(index == nums.length) {
             if(target == 0) {
                 Oami.add(new ArrayList<>(list));
