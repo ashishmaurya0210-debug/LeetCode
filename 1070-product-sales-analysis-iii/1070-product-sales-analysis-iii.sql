@@ -7,8 +7,4 @@ join (
     group by product_id
 ) f
 on s.product_id = f.product_id
-and s.year = f.first_year;
-
-
-
-
+and s.year = f.first_year
