@@ -777,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [1070-product-sales-analysis-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1148-article-views-i) |
+| [1164-product-price-at-a-given-date](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1164-product-price-at-a-given-date) |
 | [1251-average-selling-price](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1251-average-selling-price) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1661-average-time-of-process-per-machine](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1661-average-time-of-process-per-machine) |
