@@ -308,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0223-rectangle-area](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0223-rectangle-area) |
+| [0263-ugly-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
