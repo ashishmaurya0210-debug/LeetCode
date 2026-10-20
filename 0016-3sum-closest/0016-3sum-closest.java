@@ -26,8 +26,9 @@ class Solution {
                     closestSum = sum;
                 }
                 
-
-                if(sum <= target) {
+                if(sum == target) {
+                    return sum;
+                } else if(sum < target) {
                     left++;
                 } else {
                     right--;
