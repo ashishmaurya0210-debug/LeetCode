@@ -4,12 +4,13 @@ class Solution {
         int ans = nums[0];
 
         for(int i = 1 ; i < nums.length ; i++) {
-            int way1 = bestEnding + nums[i];
+            int way1 = nums[i] + bestEnding;
             int way2 = nums[i];
 
             bestEnding = Math.max(way1 , way2);
             ans = Math.max(ans , bestEnding);
         }
+
         return ans;
     }
 }
