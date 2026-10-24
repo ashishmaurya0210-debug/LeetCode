@@ -800,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0183-customers-who-never-order](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0183-customers-who-never-order) |
+| [0185-department-top-three-salaries](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0185-department-top-three-salaries) |
 | [0197-rising-temperature](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0550-game-play-analysis-iv) |
