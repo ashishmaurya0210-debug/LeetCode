@@ -1,58 +1,52 @@
+
 class Solution {
-    public boolean fun(int[] have, int[] need) {
-        for (int i = 0; i < 256; i++) {
-            if (have[i] < need[i]) {
-                return false;
-            }
-        }
-        return true;
-    }
-
     public String minWindow(String s, String t) {
-        int n = s.length();
-        int m = t.length();
 
-        if (n < m) {
-            return "";
+        int[] freq = new int[128];
+
+        for(char ch : t.toCharArray()) {
+            freq[ch]++;
         }
 
-        int[] have = new int[256];
-        int[] need = new int[256];
-
-        for (int i = 0; i < m; i++) {
-            need[t.charAt(i)]++;
-        }
-
-        int low = 0;
-        int high = 0;
+        int left = 0;
+        int count = t.length();
 
         int minLen = Integer.MAX_VALUE;
-        int start = -1;
+        int start = 0;
 
-        while (high < n) {
+        for(int right = 0; right < s.length(); right++) {
 
-            have[s.charAt(high)]++;
+            char ch = s.charAt(right);
 
-            while (fun(have, need)) {
-
-                int len = high - low + 1;
-
-                if (len < minLen) {
-                    minLen = len;
-                    start = low;
-                }
-
-                have[s.charAt(low)]--;
-                low++;
+            if(freq[ch] > 0) {
+                count--;
             }
 
-            high++;
+            freq[ch]--;
+
+            while(count == 0) {
+
+                if(right - left + 1 < minLen) {
+                    minLen = right - left + 1;
+                    start = left;
+                }
+
+                char leftChar = s.charAt(left);
+                freq[leftChar]++;
+
+                if(freq[leftChar] > 0) {
+                    count++;
+                }
+
+                left++;
+            }
         }
 
-        if (start == -1) {
+        if(minLen == Integer.MAX_VALUE) {
             return "";
         }
 
-        return s.substring(start, start + minLen);
+        return s.substring(start , start + minLen);
+           
     }
 }
