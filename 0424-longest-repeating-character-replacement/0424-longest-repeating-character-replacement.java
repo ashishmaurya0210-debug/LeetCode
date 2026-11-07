@@ -15,7 +15,7 @@ class Solution {
 
             maxFreq = Math.max(maxFreq , hash[ch - 'A']);
 
-            while((right - left + 1) - maxFreq > k) {
+            if((right - left + 1) - maxFreq > k) {
                 char leftChar = s.charAt(left);
                 hash[leftChar - 'A']--;
                 left++;
