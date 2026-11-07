@@ -18,12 +18,6 @@ class Solution {
             while((right - left + 1) - maxFreq > k) {
                 char leftChar = s.charAt(left);
                 hash[leftChar - 'A']--;
-
-                maxFreq = 0;
-
-                for(int i = 0 ; i < 26 ; i++) {
-                    maxFreq = Math.max(maxFreq , hash[i]);
-                }
                 left++;
             }
 
