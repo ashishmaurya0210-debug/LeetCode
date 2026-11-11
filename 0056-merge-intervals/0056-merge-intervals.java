@@ -1,26 +1,37 @@
+
 class Solution {
-    public int[][] merge(int[][] grid) {
+    public int[][] merge(int[][] nums) {
+        if(nums.length == 0) {
+            return new int[0][0];
+        }
 
-        ArrayList<int[]> list = new ArrayList<>();
+        ArrayList<ArrayList<Integer>> list = new ArrayList<>();
 
-        Arrays.sort(grid , (a , b) -> a[0] - b[0]);
+        Arrays.sort(nums , (a , b) -> a[0] - b[0]);
 
-        int start = grid[0][0];
-        int end = grid[0][1];
+        int start = nums[0][0];
+        int end = nums[0][1];
 
-        for(int i = 1 ; i < grid.length ; i++) {
-            if(end >= grid[i][0]) {
-                end = Math.max(end , grid[i][1]);
+        for(int i = 1 ; i < nums.length ; i++) {
+            if(end >= nums[i][0]) {
+                end = Math.max(end , nums[i][1]);
+                continue;
             } else {
-                list.add(new int[]{start , end});
-
-                start = grid[i][0];
-                end = grid[i][1];
+                list.add(new ArrayList<>(Arrays.asList(start , end)));
+                start = nums[i][0];
+                end = nums[i][1];
             }
         }
 
-        list.add(new int[]{start , end});
+        list.add(new ArrayList<>(Arrays.asList(start , end)));
 
-        return list.toArray(new int[list.size()][]);
+        int[][] ans = new int[list.size()][2];
+
+        for(int i = 0 ; i < list.size() ; i++) {
+            ans[i][0] = list.get(i).get(0);
+            ans[i][1] = list.get(i).get(1);
+        }
+
+        return ans;
     }
 }
