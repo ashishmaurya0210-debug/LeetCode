@@ -1,35 +1,34 @@
+
 class Solution {
     public int[] pivotArray(int[] nums, int pivot) {
-        ArrayList<Integer> lesser = new ArrayList<>();
-        ArrayList<Integer> equal = new ArrayList<>();
-        ArrayList<Integer> greater = new ArrayList<>();
+
+        int pivotElement = 0;
+        int lesserElement = 0;
 
         for(int i = 0 ; i < nums.length ; i++) {
-            if(nums[i] < pivot) {
-                lesser.add(nums[i]);
-            } else if(nums[i] > pivot) {
-                greater.add(nums[i]);
-            } else {
-                equal.add(nums[i]);
+            if(nums[i] == pivot) {
+                pivotElement++;
+            } else if(nums[i] < pivot) {
+                lesserElement++;
             }
         }
 
-        int index = 0;
-        for(int i = 0 ; i < lesser.size() ; i++) {
-            nums[index] = lesser.get(i);
-            index++;
+        int[] ans = new int[nums.length];
+
+        int lesserIndex = 0;
+        int pivotIndex = lesserElement;
+        int greaterIndex = pivotIndex + pivotElement;
+
+        for(int i = 0 ; i < nums.length ; i++) {
+            if(nums[i] < pivot) {
+                ans[lesserIndex++] = nums[i];
+            } else if(nums[i] > pivot) {
+                ans[greaterIndex++] = nums[i];
+            } else {
+                ans[pivotIndex++] = nums[i];
+            }
         }
 
-        for(int i = 0 ; i < equal.size() ; i++) {
-            nums[index] = equal.get(i);
-            index++;
-        }
-
-        for(int i = 0 ; i < greater.size() ; i++) {
-            nums[index] = greater.get(i);
-            index++;
-        }
-
-        return nums;
+        return ans;
     }
 }
