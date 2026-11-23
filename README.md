@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0965-univalued-binary-tree) |
@@ -501,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0572-subtree-of-another-tree) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
@@ -687,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
+| [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
@@ -788,6 +791,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
