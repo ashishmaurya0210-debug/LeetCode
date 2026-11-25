@@ -1,30 +1,33 @@
 class Solution {
-    private void dfs(ArrayList<ArrayList<Integer>> adj , int nodes , boolean[] visited) {
-        visited[nodes] = true;
+    private void dfs(ArrayList<ArrayList<Integer>> list , int node , boolean[] visited) {
+        visited[node] = true;
 
-        for(int i = 0 ; i < adj.get(nodes).size() ; i++) {
-            int neighbour = adj.get(nodes).get(i);
+        for(int i = 0 ; i < list.get(node).size() ; i++) {
+            int neighbour = list.get(node).get(i);
 
             if(!visited[neighbour]) {
-                dfs(adj , neighbour , visited);
+                dfs(list , neighbour , visited);
             }
         }
     }
-    public int findCircleNum(int[][] nodes) {
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
 
-        int n = nodes.length;
+    public int findCircleNum(int[][] grid) {
+        ArrayList<ArrayList<Integer>> list = new ArrayList<>();
+
+        int n = grid.length;
 
         for(int i = 0 ; i < n ; i++) {
-            adj.add(new ArrayList<>());
+            list.add(new ArrayList<>());
         }
 
-        for(int i = 0 ; i < n ; i++) {
-            for(int j = 0 ; j < n ; j++) {
-                if(nodes[i][j] == 1) {
-                    if(i != j) {
-                        adj.get(i).add(j);
-                        adj.get(j).add(i);
+        for(int row = 0 ; row < n ; row++) {
+            for(int col = 0 ; col < n ; col++) {
+                if(grid[row][col] == 1) {
+                    if(row != col) {
+                        list.get(row).add(col);
+                        list.get(col).add(row);
+                        grid[row][col] = 0;
+                        grid[col][row] = 0;
                     }
                 }
             }
@@ -32,15 +35,16 @@ class Solution {
 
         boolean[] visited = new boolean[n];
 
-        int province = 0;
+        int provinces = 0;
 
         for(int i = 0 ; i < n ; i++) {
             if(!visited[i]) {
-                province++;
-                dfs(adj , i , visited);
+                dfs(list , i , visited);
+                provinces++;
             }
         }
 
-        return province;
+        return provinces;
+
     }
 }
