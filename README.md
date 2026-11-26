@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0986-interval-list-intersections) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -454,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0965-univalued-binary-tree) |
+| [0994-rotting-oranges](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0994-rotting-oranges) |
 | [1672-richest-customer-wealth](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Heap (Priority Queue)
