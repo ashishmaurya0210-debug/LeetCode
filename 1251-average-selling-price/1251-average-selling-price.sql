@@ -1,8 +1,9 @@
 # Write your MySQL query statement below
-select a.product_id , round(coalesce(sum(b.units * a.price)/sum(b.units),0),2) as average_price 
-from Prices a
-left join UnitsSold b
-on a.product_id = b.product_id
-and b.purchase_date <= a.end_date      
-and b.purchase_date >= a.start_date    
-group by a.product_id;
+select p.product_id , round(coalesce(sum(p.price * u.units)/sum(u.units),0),2) as average_price 
+from Prices p
+-- join UnitsSold u
+left join UnitsSold u
+on p.product_id = u.product_id
+and u.purchase_date <= p.end_date
+and u.purchase_date >= p.start_date 
+group by p.product_id;  
