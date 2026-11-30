@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1046-last-stone-weight) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1254-number-of-closed-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1254-number-of-closed-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1765-map-of-highest-peak](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1765-map-of-highest-peak) |
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1254-number-of-closed-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -600,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0994-rotting-oranges) |
+| [1254-number-of-closed-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1765-map-of-highest-peak](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1765-map-of-highest-peak) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -815,6 +819,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
+| [1254-number-of-closed-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Data Stream
