@@ -3,10 +3,10 @@ class Node {
     int second;
     int third;
 
-    Node(int _first, int _second, int _third) {
-        this.first = _first;
-        this.second = _second;
-        this.third = _third;
+    Node(int first, int second, int third) {
+        this.first = first;
+        this.second = second;
+        this.third = third;
     }
 }
 
