@@ -1,62 +1,59 @@
-class Node {
-    int first;
-    int second;
-    int third;
-
-    Node(int first, int second, int third) {
-        this.first = first;
-        this.second = second;
-        this.third = third;
-    }
-}
-
 class Solution {
-    public int[][] updateMatrix(int[][] mat) {
-        int n = mat.length;
-        int m = mat[0].length;
+    class Node {
+        int row;
+        int col;
+        int step;
 
-        int vis[][] = new int[n][m];
-        int dist[][] = new int[n][m];
+        Node(int row , int col , int step) {
+            this.row = row;
+            this.col = col;
+            this.step = step;
+        }
+    }
 
-        Queue<Node> q = new LinkedList<Node>();
+    public int[][] updateMatrix(int[][] grid) {
+        int m = grid.length;
+        int n = grid[0].length;
 
-        for(int i = 0 ; i < n ; i++) {
-            for(int j = 0 ; j < m ; j++) {
-                if(mat[i][j] == 0) {
+        int[][] distance = new int[m][n];
+
+        boolean[][] visited = new boolean[m][n];
+
+        Queue<Node> q = new LinkedList<>();
+
+        for(int i = 0 ; i < m ; i++) {
+            for(int j = 0 ; j < n ; j++) {
+                if(grid[i][j] == 0) {
                     q.add(new Node(i , j , 0));
-                    vis[i][j] = 1;
-                }
-                else {
-                    vis[i][j] = 0;
+                    visited[i][j] = true;
+                } else {
+                    visited[i][j] = false;
                 }
             }
         }
 
-        int delRow[] = {-1 , 0 , +1 , 0};
-        int delCol[] = {0 , +1 , 0 , -1};
+        int[] x = {1 , -1 , 0 , 0};
+        int[] y = {0 , 0 , -1 , 1};
 
         while(!q.isEmpty()) {
             Node node = q.poll();
-            
-            int row = node.first;
-            int col = node.second;
-            int steps = node.third;
 
-            dist[row][col] = steps;
+            int r = node.row;
+            int c = node.col;
+            int s = node.step;
+
+            distance[r][c] = s;
 
             for(int i = 0 ; i < 4 ; i++) {
-                int nrow = row + delRow[i];
-                int ncol = col + delCol[i];
+                int nR = r + x[i];
+                int nC = c + y[i];
 
-                if(nrow >= 0 && nrow < n && ncol >= 0 && ncol < m
-                   && vis[nrow][ncol] == 0) {
-
-                    vis[nrow][ncol] = 1;
-                    q.add(new Node(nrow , ncol , steps + 1));
+                if(nR >= 0 && nC >= 0 && nR < m && nC < n && !visited[nR][nC]) {
+                    visited[nR][nC] = true;
+                    q.add(new Node(nR , nC , s+1));
                 }
             }
         }
-
-        return dist;
+        return distance;
     }
 }
