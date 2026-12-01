@@ -1,19 +1,16 @@
+
 class Solution {
-    private boolean bfs(int start, int[][] graph, int[] color) {
-        Queue<Integer> q = new LinkedList<>();
+    private boolean dfs(int node, int[][] graph, int[] color) {
 
-        q.add(start);
-        color[start] = 0;
-
-        while(!q.isEmpty()) {
-            int node = q.poll();
-            for(int neighbour : graph[node]) {
-                if(color[neighbour] == -1) {
-                    color[neighbour] = 1 - color[node];
-                    q.add(neighbour);
-                } else if (color[neighbour] == color[node]) {
+        for(int i = 0; i < graph[node].length; i++) {
+            int neighbour = graph[node][i];
+            if(color[neighbour] == -1) {
+                color[neighbour] = 1 - color[node];
+                if(!dfs(neighbour, graph, color)) {
                     return false;
                 }
+            } else if(color[neighbour] == color[node]) {
+                return false;
             }
         }
 
@@ -29,7 +26,8 @@ class Solution {
 
         for(int i = 0; i < V; i++) {
             if(color[i] == -1) {
-                if(!bfs(i, graph, color)) {
+                color[i] = 0;
+                if(!dfs(i, graph, color)) {
                     return false;
                 }
             }
