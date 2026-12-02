@@ -1,62 +1,59 @@
-class Node {
-    int first;
-    int second;
-    int third;
-
-    Node(int first, int second, int third) {
-        this.first = first;
-        this.second = second;
-        this.third = third;
-    }
-}
-
 class Solution {
+    class Node {
+        int row;
+        int col;
+        int step;
+
+        Node(int row , int col , int step) {
+            this.row = row;
+            this.col = col;
+            this.step = step;
+        }
+    }
+
     public int[][] highestPeak(int[][] isWater) {
-        int n = isWater.length;
-        int m = isWater[0].length;
+        int m = isWater.length;
+        int n = isWater[0].length;
 
-        int vis[][] = new int[n][m];
-        int dist[][] = new int[n][m];
+        Queue<Node> q = new LinkedList<>();
 
-        Queue<Node> q = new LinkedList<Node>();
+        int[][] height = new int[m][n];
+        boolean[][] visited = new boolean[m][n];
 
-        for(int i = 0 ; i < n ; i++) {
-            for(int j = 0 ; j < m ; j++) {
+        for(int i = 0 ; i < m ; i++) {
+            for(int j = 0 ; j < n ; j++) {
                 if(isWater[i][j] == 1) {
-                    q.add(new Node(i , j , 0));
-                    vis[i][j] = 1;
-                }
-                else {
-                    vis[i][j] = 0;
+                    visited[i][j] = true;
+                    q.offer(new Node(i , j , 0));
+                } else {
+                    visited[i][j] = false;
                 }
             }
         }
 
-        int delRow[] = {-1 , 0 , +1 , 0};
-        int delCol[] = {0 , +1 , 0 , -1};
+        int[] x = {1 , -1 , 0 , 0};
+        int[] y = {0 , 0 , 1 , -1};
 
         while(!q.isEmpty()) {
-            Node node = q.poll();
+            Node cell = q.poll();
+            int r = cell.row;
+            int c = cell.col;
+            int dis = cell.step;
 
-            int row = node.first;
-            int col = node.second;
-            int steps = node.third;
-
-            dist[row][col] = steps;
+            height[r][c] = dis;
 
             for(int i = 0 ; i < 4 ; i++) {
-                int nrow = row + delRow[i];
-                int ncol = col + delCol[i];
+                int nR = r + x[i];
+                int nC = c + y[i];
 
-                if(nrow >= 0 && nrow < n && ncol >= 0 && ncol < m
-                   && vis[nrow][ncol] == 0) {
+                // int neighbour = isWater[nR][nC];
 
-                    vis[nrow][ncol] = 1;
-                    q.add(new Node(nrow , ncol , steps + 1));
+                if(nR >= 0 && nC >= 0 && nR < m && nC < n && !visited[nR][nC]) {
+                    q.offer(new Node(nR , nC , dis + 1));
+                    visited[nR][nC] = true;
                 }
             }
         }
-
-        return dist;
+        return height;
     }
 }
