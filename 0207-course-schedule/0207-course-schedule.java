@@ -1,5 +1,5 @@
 class Solution {
-    private void topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree) {
+    private void topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree , ArrayList<Integer> sorted) {
         Queue<Integer> q = new LinkedList<>();
 
         for(int i = 0 ; i < indegree.length ; i++) {
@@ -9,22 +9,24 @@ class Solution {
         }
 
         while(!q.isEmpty()) {
-            int p = q.poll();
+            int course = q.poll();
 
-            for(int i = 0 ; i < adj.get(p).size() ; i++) {
-                int neighbour = adj.get(p).get(i);
+            sorted.add(course);
 
-                indegree[neighbour]--;
+            for(int i = 0 ; i < adj.get(course).size() ; i++) {
+                int dependentCourse = adj.get(course).get(i);
 
-                if(indegree[neighbour] == 0) {
-                    q.offer(neighbour);
+                indegree[dependentCourse]--;
+
+                if(indegree[dependentCourse] == 0) {
+                    q.offer(dependentCourse);
                 }
             }
         }
     }
-    public boolean canFinish(int numCourses, int[][] prerequisites) {
 
-        int n = prerequisites.length;
+    public boolean canFinish(int numCourses, int[][] prerequisites) {
+        int[] indegree = new int[numCourses];
 
         ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
 
@@ -32,23 +34,19 @@ class Solution {
             adj.add(new ArrayList<>());
         }
 
-        int[] indegree = new int[numCourses];
+        for(int i = 0 ; i < prerequisites.length ; i++) {
+            int course = prerequisites[i][0];
+            int prerequisite = prerequisites[i][1];
 
-        for(int[] prerequisite : prerequisites) {
-            int u = prerequisite[0];
-            int v = prerequisite[1];
+            adj.get(prerequisite).add(course);
 
-            adj.get(u).add(v);
-            indegree[v]++;
+            indegree[course]++;
         }
 
-        topologicalSort(adj , indegree);
+        ArrayList<Integer> sorted = new ArrayList<>();
 
-        for(int i = 0 ; i < indegree.length-1 ; i++) {
-            if(indegree[i] != 0) {
-                return false;
-            }
-        }
-        return true;
+        topologicalSort(adj , indegree , sorted);
+
+        return sorted.size() == numCourses;
     }
 }
