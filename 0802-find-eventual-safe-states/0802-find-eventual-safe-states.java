@@ -1,45 +1,44 @@
 class Solution {
-    private boolean dfsCheck(int node, int[][] graph, int vis[], int pathVis[], int check[]) {
+    private boolean dfs(int[][] graph , int node , boolean[] visited , boolean[] pathVisited , boolean[] check) {
+        visited[node] = true;
+        pathVisited[node] = true;
+        check[node] = false;
 
-        vis[node] = 1;
-        pathVis[node] = 1;
-        check[node] = 0;
+        for(int i = 0 ; i < graph[node].length ; i++) {
+            int neighbour = graph[node][i];
 
-        for(int it : graph[node]) {
-
-            if(vis[it] == 0) {
-                if(dfsCheck(it, graph, vis, pathVis, check) == true) {
+            if(!visited[neighbour]) {
+                if(dfs(graph , neighbour , visited , pathVisited , check)) {
                     return true;
                 }
-            } else if(pathVis[it] == 1) {
+            } else if(pathVisited[neighbour]) {
                 return true;
             }
         }
 
-        check[node] = 1;
-        pathVis[node] = 0;
+        check[node] = true;
+        pathVisited[node] = false;
 
         return false;
     }
 
     public List<Integer> eventualSafeNodes(int[][] graph) {
-
         int V = graph.length;
 
-        int vis[] = new int[V];
-        int pathVis[] = new int[V];
-        int check[] = new int[V];
+        boolean[] visited = new boolean[V];
+        boolean[] pathVisited = new boolean[V];
+        boolean[] check = new boolean[V];
 
-        for(int i = 0; i < V; i++) {
-            if(vis[i] == 0) {
-                dfsCheck(i, graph, vis, pathVis, check);
+        for(int i = 0 ; i < V ; i++) {
+            if(!visited[i]) {
+                dfs(graph , i , visited , pathVisited , check);
             }
         }
 
         List<Integer> safeNodes = new ArrayList<>();
 
-        for(int i = 0; i < V; i++) {
-            if(check[i] == 1) {
+        for(int i = 0 ; i < V ; i++) {
+            if(check[i]) {
                 safeNodes.add(i);
             }
         }
