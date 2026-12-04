@@ -1,5 +1,5 @@
 class Solution {
-    private void topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree , ArrayList<Integer> sorted) {
+    private void topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree) {
         Queue<Integer> q = new LinkedList<>();
 
         for(int i = 0 ; i < indegree.length ; i++) {
@@ -10,8 +10,6 @@ class Solution {
 
         while(!q.isEmpty()) {
             int course = q.poll();
-
-            sorted.add(course);
 
             for(int i = 0 ; i < adj.get(course).size() ; i++) {
                 int dependentCourse = adj.get(course).get(i);
@@ -34,19 +32,22 @@ class Solution {
             adj.add(new ArrayList<>());
         }
 
-        for(int i = 0 ; i < prerequisites.length ; i++) {
-            int course = prerequisites[i][0];
-            int prerequisite = prerequisites[i][1];
+        for(int[] prerequisite : prerequisites) {
+            int course = prerequisite[0];
+            int prereq =prerequisite[1];
 
-            adj.get(prerequisite).add(course);
+            adj.get(prereq).add(course);
 
             indegree[course]++;
         }
 
-        ArrayList<Integer> sorted = new ArrayList<>();
+        topologicalSort(adj , indegree);
 
-        topologicalSort(adj , indegree , sorted);
-
-        return sorted.size() == numCourses;
+        for(int i = 0 ; i < indegree.length-1 ; i++) {
+            if(indegree[i] != 0) {
+                return false;
+            }
+        }
+        return true;
     }
 }
