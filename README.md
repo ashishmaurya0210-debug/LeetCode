@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
