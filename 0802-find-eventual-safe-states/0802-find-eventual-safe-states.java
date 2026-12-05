@@ -1,48 +1,55 @@
 class Solution {
-    private boolean dfs(int[][] graph , int node , boolean[] visited , boolean[] pathVisited , boolean[] check) {
-        visited[node] = true;
-        pathVisited[node] = true;
-        check[node] = false;
-
-        for(int i = 0 ; i < graph[node].length ; i++) {
-            int neighbour = graph[node][i];
-
-            if(!visited[neighbour]) {
-                if(dfs(graph , neighbour , visited , pathVisited , check)) {
-                    return true;
-                }
-            } else if(pathVisited[neighbour]) {
-                return true;
+    public void topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree , ArrayList<Integer> result) {
+        Queue<Integer> q = new LinkedList<>();
+        
+        for(int i = 0 ; i < indegree.length ; i++) {
+            if(indegree[i] == 0) {
+                q.add(i);
             }
         }
-
-        check[node] = true;
-        pathVisited[node] = false;
-
-        return false;
+        
+        while(!q.isEmpty()) {
+            int node = q.poll();
+            result.add(node);
+            
+            for(int i = 0 ; i < adj.get(node).size() ; i++) {
+                int neighbour = adj.get(node).get(i);
+                
+                indegree[neighbour]--;
+                
+                if(indegree[neighbour] == 0) {
+                    q.add(neighbour);
+                }
+            }
+        }
     }
 
     public List<Integer> eventualSafeNodes(int[][] graph) {
         int V = graph.length;
 
-        boolean[] visited = new boolean[V];
-        boolean[] pathVisited = new boolean[V];
-        boolean[] check = new boolean[V];
+        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
+
+        int[] indegree = new int[V];
 
         for(int i = 0 ; i < V ; i++) {
-            if(!visited[i]) {
-                dfs(graph , i , visited , pathVisited , check);
+            adj.add(new ArrayList<>());
+        }
+
+        for(int i = 0 ; i < V ; i++) {
+            for(int j = 0 ; j < graph[i].length ; j++) {
+                int neighbour = graph[i][j];
+
+                adj.get(neighbour).add(i);
+                indegree[i]++;
             }
         }
 
-        List<Integer> safeNodes = new ArrayList<>();
+        ArrayList<Integer> topoSort = new ArrayList<>();
 
-        for(int i = 0 ; i < V ; i++) {
-            if(check[i]) {
-                safeNodes.add(i);
-            }
-        }
+        topologicalSort(adj , indegree , topoSort);
 
-        return safeNodes;
+        Collections.sort(topoSort);
+
+        return topoSort;
     }
 }
