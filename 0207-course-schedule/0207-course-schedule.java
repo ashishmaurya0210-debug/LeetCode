@@ -38,9 +38,12 @@ class Solution {
             int course = courses[0];
             int prerequisite = courses[1];
 
-            adj.get(course).add(prerequisite);
+            //direction is from b -> a
+            //works here as there only true or false have to be returned
+            //a->b also works here
+            adj.get(prerequisite).add(course);
 
-            indegree[prerequisite]++;
+            indegree[course]++;
         }
 
         ArrayList<Integer> sorted = new ArrayList<>();
