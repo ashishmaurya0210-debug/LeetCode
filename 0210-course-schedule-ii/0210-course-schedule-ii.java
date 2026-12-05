@@ -1,61 +1,63 @@
 class Solution {
-    private int topologicalSort(ArrayList<ArrayList<Integer>> adj , int[] indegree , int[] sorted) {
+    private void topologicalSort(ArrayList<ArrayList<Integer>> adj, int[] indegree, ArrayList<Integer> topoSort) {
         Queue<Integer> q = new LinkedList<>();
 
-        for(int i = 0 ; i < indegree.length ; i++) {
+        for(int i = 0; i < indegree.length; i++) {
             if(indegree[i] == 0) {
-                q.offer(i);
+                q.add(i);
             }
         }
 
-        int index = 0;
-
         while(!q.isEmpty()) {
             int course = q.poll();
+            topoSort.add(course);
 
-            sorted[index] = course;
-            index++;
-
-            for(int i = 0 ; i < adj.get(course).size() ; i++) {
+            for(int i = 0; i < adj.get(course).size(); i++) {
                 int dependentCourse = adj.get(course).get(i);
 
                 indegree[dependentCourse]--;
 
                 if(indegree[dependentCourse] == 0) {
-                    q.offer(dependentCourse);
+                    q.add(dependentCourse);
                 }
             }
         }
-
-        return index;
     }
 
     public int[] findOrder(int numCourses, int[][] prerequisites) {
-        int[] indegree = new int[numCourses];
+
+        int V = numCourses;
 
         ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
 
-        for(int i = 0 ; i < numCourses ; i++) {
+        for(int i = 0; i < V; i++) {
             adj.add(new ArrayList<>());
         }
 
-        for(int i = 0 ; i < prerequisites.length ; i++) {
-            int course = prerequisites[i][0];
-            int prerequisite = prerequisites[i][1];
+        int[] indegree = new int[V];
+
+        for(int[] courses : prerequisites) {
+            int course = courses[0];
+            int prerequisite = courses[1];
 
             adj.get(prerequisite).add(course);
-
             indegree[course]++;
         }
 
-        int[] sorted = new int[numCourses];
+        ArrayList<Integer> topoSort = new ArrayList<>();
 
-        int count = topologicalSort(adj , indegree , sorted);
+        topologicalSort(adj, indegree, topoSort);
 
-        if(count != numCourses) {
+        if(topoSort.size() != V) {
             return new int[0];
         }
 
-        return sorted;
+        int[] topoSorted = new int[V];
+
+        for(int i = 0; i < V; i++) {
+            topoSorted[i] = topoSort.get(i);
+        }
+
+        return topoSorted;
     }
 }
