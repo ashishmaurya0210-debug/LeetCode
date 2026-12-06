@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1818-minimum-absolute-sum-difference](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1818-minimum-absolute-sum-difference) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2208-minimum-operations-to-halve-array-sum) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Divide and Conquer
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1544-make-the-string-great) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -739,16 +742,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Combinatorics
 |  |
 | ------- |
