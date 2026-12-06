@@ -1,42 +1,47 @@
-
 class Solution {
     public List<String> findAllRecipes(String[] recipes, List<List<String>> ingredients, String[] supplies) {
         int n = recipes.length;
-        List<String> result = new ArrayList<>();
-
-        HashSet<String> set = new HashSet<>();
-
-        for(String supply : supplies) {
-            set.add(supply);
-        }
-
-        boolean[] cooked = new boolean[n];
-
-        int count = n;
-
-        while(count-- > 0) {
-            for(int j = 0; j < n; j++) {
-                if(cooked[j]) {
-                    continue;
-                }
-
-                boolean banpaega = true;
-
-                for(int k = 0; k < ingredients.get(j).size(); k++) {
-                    if(!set.contains(ingredients.get(j).get(k))) {
-                        banpaega = false;
-                        break;
-                    }
-                }
-
-                if(banpaega) {
-                    set.add(recipes[j]);
-                    result.add(recipes[j]);
-                    cooked[j] = true;
+        Set<String> st = new HashSet<>(Arrays.asList(supplies));
+        
+        // adj
+        Map<String, List<Integer>> adj = new HashMap<>(); // ingredient ---> recipe
+        int[] indegree = new int[n];
+        
+        for (int recipe = 0; recipe < n; recipe++) {
+            for (String ingredient : ingredients.get(recipe)) {
+                if (!st.contains(ingredient)) {
+                    adj.putIfAbsent(ingredient, new ArrayList<>());
+                    adj.get(ingredient).add(recipe);
+                    indegree[recipe]++;
                 }
             }
         }
+        
+        Queue<Integer> q = new LinkedList<>();
+        
+        for (int i = 0; i < n; i++) {
+            if (indegree[i] == 0) {
+                q.add(i);
+            }
+        }
+        
+        List<String> cooked = new ArrayList<>();
 
-        return result;
+        while (!q.isEmpty()) {
+            int i = q.poll();
+            String recipe = recipes[i];
+            cooked.add(recipe);
+            
+            if (adj.containsKey(recipe)) {
+                for (int idx : adj.get(recipe)) {
+                    indegree[idx]--;
+                    if (indegree[idx] == 0) {
+                        q.add(idx);
+                    }
+                }
+            }
+        }
+        
+        return cooked;
     }
 }
