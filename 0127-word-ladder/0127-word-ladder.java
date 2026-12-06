@@ -1,6 +1,5 @@
-
 class Solution {
-    private int bfs(HashMap<String, List<String>> adj, String start, String end) {
+    private int bfs(HashMap<String , List<String>> adj , String start , String end) {
         Queue<String> q = new LinkedList<>();
         HashSet<String> visited = new HashSet<>();
 
@@ -12,7 +11,7 @@ class Solution {
         while(!q.isEmpty()) {
             int size = q.size();
 
-            for(int i = 0; i < size; i++) {
+            for(int i = 0 ; i < size ; i++) {
                 String word = q.poll();
 
                 if(word.equals(end)) {
@@ -26,10 +25,8 @@ class Solution {
                     }
                 }
             }
-
             level++;
         }
-
         return 0;
     }
 
@@ -39,7 +36,7 @@ class Solution {
             return 0;
         }
 
-        HashMap<String, List<String>> adj = new HashMap<>();
+        HashMap<String , List<String>> adj = new HashMap<>();
 
         List<String> words = new ArrayList<>(wordList);
 
@@ -48,18 +45,17 @@ class Solution {
         }
 
         for(String word : words) {
-            adj.put(word, new ArrayList<>());
+            adj.put(word , new ArrayList<>());
         }
 
-        for(int i = 0; i < words.size(); i++) {
-            for(int j = i + 1; j < words.size(); j++) {
-
+        for(int i = 0 ; i < words.size()-1 ; i++) {
+            for(int j = i+1 ; j < words.size() ; j++) {
                 String str1 = words.get(i);
                 String str2 = words.get(j);
 
                 int change = 0;
 
-                for(int k = 0; k < str1.length(); k++) {
+                for(int k = 0 ; k < str1.length() ; k++) {
                     if(str1.charAt(k) != str2.charAt(k)) {
                         change++;
                     }
@@ -72,6 +68,6 @@ class Solution {
             }
         }
 
-        return bfs(adj, beginWord, endWord);
+        return bfs(adj , beginWord , endWord);
     }
 }
