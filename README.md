@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0141-linked-list-cycle) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0097-interleaving-string) |
+| [0127-word-ladder](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0127-word-ladder](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
@@ -946,4 +949,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
