@@ -1,73 +1,56 @@
 class Solution {
-    private int bfs(HashMap<String , List<String>> adj , String start , String end) {
-        Queue<String> q = new LinkedList<>();
-        HashSet<String> visited = new HashSet<>();
+    class Pair {
+        String word;
+        int step;
 
-        q.offer(start);
-        visited.add(start);
-
-        int level = 1;
-
-        while(!q.isEmpty()) {
-            int size = q.size();
-
-            for(int i = 0 ; i < size ; i++) {
-                String word = q.poll();
-
-                if(word.equals(end)) {
-                    return level;
-                }
-
-                for(String next : adj.get(word)) {
-                    if(!visited.contains(next)) {
-                        visited.add(next);
-                        q.offer(next);
-                    }
-                }
-            }
-            level++;
+        Pair(String word, int step) {
+            this.word = word;
+            this.step = step;
         }
-        return 0;
     }
 
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
 
-        if(!wordList.contains(endWord)) {
-            return 0;
+        Queue<Pair> q = new LinkedList<>();
+        q.add(new Pair(beginWord, 1));
+
+        HashSet<String> set = new HashSet<>();
+
+        int len = wordList.size();
+
+        for(int i = 0; i < len; i++) {
+            set.add(wordList.get(i));
         }
 
-        HashMap<String , List<String>> adj = new HashMap<>();
+        set.remove(beginWord);
 
-        List<String> words = new ArrayList<>(wordList);
+        while(!q.isEmpty()) {
 
-        if(!words.contains(beginWord)) {
-            words.add(beginWord);
-        }
+            String word = q.peek().word;
+            int steps = q.peek().step;
+            q.remove();
 
-        for(String word : words) {
-            adj.put(word , new ArrayList<>());
-        }
+            if(word.equals(endWord)) {
+                return steps;
+            }
 
-        for(int i = 0 ; i < words.size()-1 ; i++) {
-            for(int j = i+1 ; j < words.size() ; j++) {
-                String str1 = words.get(i);
-                String str2 = words.get(j);
+            for(int i = 0; i < word.length(); i++) {
 
-                int change = 0;
+                for(char ch = 'a'; ch <= 'z'; ch++) {
 
-                for(int k = 0 ; k < str1.length() ; k++) {
-                    if(str1.charAt(k) != str2.charAt(k)) {
-                        change++;
+                    char replacedCharArray[] = word.toCharArray();
+                    replacedCharArray[i] = ch;
+
+                    String replacedWord = new String(replacedCharArray);
+
+                    if(set.contains(replacedWord)) {
+                        set.remove(replacedWord);
+                        q.add(new Pair(replacedWord, steps + 1));
                     }
-                }
-
-                if(change == 1) {
-                    adj.get(str1).add(str2);
-                    adj.get(str2).add(str1);
                 }
             }
         }
 
-        return bfs(adj , beginWord , endWord);
+        return 0;
     }
 }
