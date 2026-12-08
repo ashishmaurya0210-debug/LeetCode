@@ -2,24 +2,27 @@ class Solution {
     public int waysToSplitArray(int[] nums) {
         int n = nums.length;
 
-        long[] pre = new long[n];
-        long[] suff = new long[n];
+        long[] preAvg = new long[n];
+        long[] suffAvg = new long[n];
 
-        pre[0] = 0;
-        suff[0] = 0;
+        long pre = 0;
 
-        for(int i = 1; i < n; i++) {
-            pre[i] = pre[i - 1] + nums[i - 1];
+        for(int i = 0; i < n; i++) {
+            pre += nums[i];
+            preAvg[i] = pre;
         }
 
-        for(int i = n - 2; i >= 0; i--) {
-            suff[i] = suff[i + 1] + nums[i + 1];
+        long suff = 0;
+
+        for(int i = n-1; i >= 0; i--) {
+            suff += nums[i];
+            suffAvg[i] = suff;
         }
 
         int split = 0;
 
-        for(int i = 0; i < n - 1; i++) {
-            if(pre[i + 1] >= suff[i]) {
+        for(int i = 0; i < n-1; i++) {
+            if(preAvg[i] >= suffAvg[i+1]) {
                 split++;
             }
         }
