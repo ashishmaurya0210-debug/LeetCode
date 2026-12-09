@@ -1,33 +1,43 @@
 class Solution {
-    private void dfs(char[][] board , int row , int col) {
-        if(row < 0 || row >= board.length || col < 0 || col >= board[0].length) {
-            return;
-        }
-
-        if(board[row][col] == '.') {
-            return;
-        }
-
+    private void bfs(char[][] board , int row , int col) {
+        Queue<int[]> q = new LinkedList<>();
+        q.add(new int[]{row , col});
         board[row][col] = '.';
 
-        dfs(board , row - 1 , col);
-        dfs(board , row + 1 , col);
-        dfs(board , row , col + 1);
-        dfs(board , row , col - 1);
+        int[] x = {1 , -1 , 0 , 0};
+        int[] y = {0 , 0 , -1 , 1};
+
+        while(!q.isEmpty()) {
+            int[] cell = q.poll();
+
+            int r = cell[0];
+            int c = cell[1];
+
+            for(int i = 0 ; i < 4 ; i++) {
+                int nR = r + x[i];
+                int nC = c + y[i];
+
+                if(nR >= 0 && nC >= 0 && nR < board.length && nC < board[0].length && board[nR][nC] == 'X') {
+                    q.offer(new int[]{nR , nC});
+                    board[nR][nC] = '.';
+                }
+            }
+        }
     }
 
     public int countBattleships(char[][] board) {
-        int battleship = 0;
 
-        for(int row = 0 ; row < board.length ; row++) {
-            for(int col = 0 ; col < board[0].length ; col++) {
-                if(board[row][col] == 'X') {
-                    dfs(board , row , col);
-                    battleship++;
+        int battleships = 0;
+        
+        for(int i = 0 ; i < board.length ; i++) {
+            for(int j = 0 ; j < board[0].length ; j++) {
+                if(board[i][j] == 'X') {
+                    bfs(board , i , j);
+                    battleships++;
                 }
             }
         }
 
-        return battleship;
+        return battleships;
     }
 }
