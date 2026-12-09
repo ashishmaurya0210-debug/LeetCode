@@ -7,12 +7,7 @@ class Solution {
         visited[row][col] = true;
         int count = 0;
 
-        count += dfs(grid , row + 1 , col , visited);
-        count += dfs(grid , row - 1 , col , visited);
-        count += dfs(grid , row , col + 1 , visited);
-        count += dfs(grid , row , col - 1 , visited);
-
-        return grid[row][col] + count;
+        return grid[row][col] + dfs(grid , row + 1 , col , visited) + dfs(grid , row - 1 , col , visited) + dfs(grid , row , col + 1 , visited) + dfs(grid , row , col - 1 , visited);
     }
     public int findMaxFish(int[][] grid) {
         int max = Integer.MIN_VALUE;
