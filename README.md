@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2574-left-and-right-sum-differences](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2661-first-completely-painted-row-or-column](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2661-first-completely-painted-row-or-column) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [2661-first-completely-painted-row-or-column](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2661-first-completely-painted-row-or-column) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Divide and Conquer
 |  |
@@ -654,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1765-map-of-highest-peak](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1765-map-of-highest-peak) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2661-first-completely-painted-row-or-column](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2661-first-completely-painted-row-or-column) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
