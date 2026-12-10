@@ -1,5 +1,23 @@
 class Solution {
 
+    private boolean checkRowPainted(int[][] mat, int row) {
+        for(int col = 0; col < mat[0].length; col++) {
+            if(mat[row][col] > 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    private boolean checkColPainted(int[][] mat, int col) {
+        for(int row = 0; row < mat.length; row++) {
+            if(mat[row][col] > 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     public int firstCompleteIndex(int[] arr, int[][] mat) {
 
         int m = mat.length;
@@ -13,9 +31,6 @@ class Solution {
             }
         }
 
-        int[] rowCountPaint = new int[m];
-        int[] colCountPaint = new int[n];
-
         for(int i = 0; i < arr.length; i++) {
 
             int val = arr[i];
@@ -25,11 +40,10 @@ class Solution {
             int row = coordinates[0];
             int col = coordinates[1];
 
-            rowCountPaint[row]++;
-            colCountPaint[col]++;
+            mat[row][col] *= -1;
 
-            if(rowCountPaint[row] == n ||
-               colCountPaint[col] == m) {
+            if(checkRowPainted(mat, row) ||
+               checkColPainted(mat, col)) {
                 return i;
             }
         }
