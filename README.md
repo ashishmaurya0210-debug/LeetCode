@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0223-rectangle-area](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0223-rectangle-area) |
 | [0263-ugly-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0263-ugly-number) |
