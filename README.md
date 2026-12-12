@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
+| [0704-binary-search](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0739-daily-temperatures) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0400-nth-digit](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0400-nth-digit) |
 | [0493-reverse-pairs](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
