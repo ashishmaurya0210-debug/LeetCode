@@ -1,65 +1,54 @@
-
 class Solution {
-
-    private void dfs(int[][] heights, boolean[][] visited,
-                     int row, int col, int prevHeight) {
-
-        int n = heights.length;
-        int m = heights[0].length;
-
-        if(row < 0 || col < 0 || row >= n || col >= m) {
-            return;
-        }
-
-        if(visited[row][col] || heights[row][col] < prevHeight) {
-            return;
-        }
-
-        visited[row][col] = true;
-
-        dfs(heights, visited, row + 1, col, heights[row][col]);
-        dfs(heights, visited, row - 1, col, heights[row][col]);
-        dfs(heights, visited, row, col + 1, heights[row][col]);
-        dfs(heights, visited, row, col - 1, heights[row][col]);
-    }
+    private final int[][] directions = {{1,0}, {-1,0}, {0,1}, {0,-1}};
 
     public List<List<Integer>> pacificAtlantic(int[][] heights) {
-
-        int n = heights.length;
-        int m = heights[0].length;
-
-        boolean[][] pacific = new boolean[n][m];
-        boolean[][] atlantic = new boolean[n][m];
-
-        // Pacific DFS
-        for(int i = 0; i < n; i++) {
-            dfs(heights, pacific, i, 0, heights[i][0]);
-        }
-
-        for(int j = 0; j < m; j++) {
-            dfs(heights, pacific, 0, j, heights[0][j]);
-        }
-
-        // Atlantic DFS
-        for(int i = 0; i < n; i++) {
-            dfs(heights, atlantic, i, m - 1, heights[i][m - 1]);
-        }
-
-        for(int j = 0; j < m; j++) {
-            dfs(heights, atlantic, n - 1, j, heights[n - 1][j]);
-        }
-
         List<List<Integer>> result = new ArrayList<>();
+        if (heights == null || heights.length == 0 || heights[0].length == 0) {
+            return result;
+        }
 
-        for(int i = 0; i < n; i++) {
-            for(int j = 0; j < m; j++) {
+        int m = heights.length;
+        int n = heights[0].length;
 
-                if(pacific[i][j] && atlantic[i][j]) {
+        boolean[][] pacificVisited = new boolean[m][n];
+        boolean[][] atlanticVisited = new boolean[m][n];
+
+        for (int i = 0; i < m; i++) {
+            dfs(heights, pacificVisited, i, 0, Integer.MIN_VALUE);
+            dfs(heights, atlanticVisited, i, n - 1, Integer.MIN_VALUE);
+        }
+
+        for (int j = 0; j < n; j++) {
+            dfs(heights, pacificVisited, 0, j, Integer.MIN_VALUE);
+            dfs(heights, atlanticVisited, m - 1, j, Integer.MIN_VALUE);
+        }
+
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (pacificVisited[i][j] && atlanticVisited[i][j]) {
                     result.add(Arrays.asList(i, j));
                 }
             }
         }
 
         return result;
+    }
+
+    private void dfs(int[][] heights, boolean[][] visited, int i, int j, int prevHeight) {
+        int m = heights.length;
+        int n = heights[0].length;
+
+        if (i < 0 || i >= m || j < 0 || j >= n
+            || visited[i][j] || heights[i][j] < prevHeight) {
+            return;
+        }
+
+        visited[i][j] = true;
+
+        for (int[] dir : directions) {
+            int ni = i + dir[0];
+            int nj = j + dir[1];
+            dfs(heights, visited, ni, nj, heights[i][j]);
+        }
     }
 }
