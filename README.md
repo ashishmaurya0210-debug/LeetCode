@@ -501,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0827-making-a-large-island) |
@@ -570,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0572-subtree-of-another-tree) |
 | [0695-max-area-of-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0827-making-a-large-island) |
@@ -680,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -776,6 +779,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0886-possible-bipartition](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0886-possible-bipartition) |
@@ -999,4 +1003,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0433-minimum-genetic-mutation) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
