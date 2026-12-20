@@ -61,13 +61,13 @@ class Solution {
         int maxTime = Integer.MIN_VALUE;
 
         for(int i = 1 ; i <= n ; i++) {
+            if(time[i] == Integer.MAX_VALUE) {
+                return -1;
+            }
+
             if(time[i] > maxTime) {
                 maxTime = time[i];
             }
-        }
-
-        if(maxTime == Integer.MAX_VALUE) {
-            return - 1;
         }
 
         return maxTime;
