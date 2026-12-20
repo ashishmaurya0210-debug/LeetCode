@@ -1,62 +1,76 @@
 class Solution {
-    public int networkDelayTime(int[][] times, int n, int k) {
+
+    class Pair {
+        int time;
+        int node;
+
+        Pair(int time , int node) {
+            this.time = time;
+            this.node = node;
+        }
+    }
+
+    public int networkDelayTime(int[][] times, int n, int src) {
+
         ArrayList<ArrayList<int[]>> adj = new ArrayList<>();
 
         for(int i = 0 ; i <= n ; i++) {
             adj.add(new ArrayList<>());
         }
 
-        for(int[] node : times) {
-            int u = node[0];
-            int v = node[1];
-            int wt = node[2];
+        for(int[] time : times) {
+            int u = time[0];
+            int v = time[1];
+            int w = time[2];
 
-            adj.get(u).add(new int[]{v , wt});
+            adj.get(u).add(new int[]{v , w});
         }
-
-        PriorityQueue<int[]> pq = new PriorityQueue<>(
-            (a , b) -> Integer.compare(a[0] , b[0])
-        );
 
         int[] time = new int[n+1];
         Arrays.fill(time , Integer.MAX_VALUE);
 
-        time[k] = 0;
-        pq.offer(new int[]{0 , k}); //{time , node}
+        time[src] = 0;
+
+        PriorityQueue<Pair> pq = new PriorityQueue<>(
+            (a , b) -> a.time - b.time
+        );
+
+        pq.offer(new Pair(0 , src));
 
         while(!pq.isEmpty()) {
-            int[] cell = pq.poll();
+            Pair p = pq.poll();
 
-            int distance = cell[0];
-            int node = cell[1];
+            int t = p.time;
+            int node = p.node;
 
-            if(distance > time[node]) {
+            if(t > time[node]) {
                 continue;
             }
 
-            for(int[] adjCell : adj.get(node)) {
-                int adjNode = adjCell[0];
-                int adjTime = adjCell[1];
+            for(int[] data : adj.get(node)) {
+                int neighbour = data[0];
+                int tm = data[1];
 
-                if(time[node] + adjTime < time[adjNode]) {
-                    time[adjNode] = time[node] + adjTime;
-                    pq.offer(new int[]{time[node]+adjTime , adjNode});
+                if(t + tm < time[neighbour]) {
+                    time[neighbour] = t + tm;
+                    pq.offer(new Pair(t + tm , neighbour));
                 }
-
             }
         }
 
-        int minTime = 0;
+        int maxTime = Integer.MIN_VALUE;
 
-        //time[0] is already infinite
-        for(int i = 1 ; i < n+1 ; i++) {
-            if(time[i] == Integer.MAX_VALUE) {
-                return -1;
+        for(int i = 1 ; i <= n ; i++) {
+            if(time[i] > maxTime) {
+                maxTime = time[i];
             }
-
-            minTime = Math.max(minTime , time[i]);
         }
 
-        return minTime;
+        if(maxTime == Integer.MAX_VALUE) {
+            return - 1;
+        }
+
+        return maxTime;
+
     }
 }
