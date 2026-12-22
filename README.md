@@ -963,6 +963,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0627-swap-sex-of-employees) |
+| [1068-product-sales-analysis-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1084-sales-analysis-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1084-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1148-article-views-i) |
