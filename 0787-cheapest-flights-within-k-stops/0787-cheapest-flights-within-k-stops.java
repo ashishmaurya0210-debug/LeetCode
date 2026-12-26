@@ -1,83 +1,78 @@
 class Solution {
     class Pair {
-        int price;
         int node;
-        int flights;
+        int price;
 
-        Pair(int price, int node, int flights) {
-            this.price = price;
+        Pair(int node, int price) {
             this.node = node;
-            this.flights = flights;
+            this.price = price;
         }
     }
 
-    public int findCheapestPrice(int n, int[][] flights,
-                                 int src, int dst, int k) {
+    class Tuple {
+        int kStops;
+        int node;
+        int price;
 
-        ArrayList<ArrayList<int[]>> adj = new ArrayList<>();
+        Tuple(int kStops, int node, int price) {
+            this.kStops = kStops;
+            this.node = node;
+            this.price = price;
+        }
+    }
+
+    public int findCheapestPrice(int n, int[][] flights, int src, int dst, int K) {
+        ArrayList<ArrayList<Pair>> adj = new ArrayList<>();
 
         for(int i = 0; i < n; i++) {
             adj.add(new ArrayList<>());
         }
 
+        int m = flights.length;
+
         for(int[] flight : flights) {
-            int from = flight[0];
-            int dest = flight[1];
+            int u = flight[0];
+            int v = flight[1];
             int price = flight[2];
 
-            adj.get(from).add(new int[]{dest, price});
+            adj.get(u).add(new Pair(v, price));
         }
 
-        PriorityQueue<Pair> pq = new PriorityQueue<>(
-            (a, b) -> Integer.compare(a.price, b.price)
-        );
+        Queue<Tuple> q = new LinkedList<>();
 
-        int[][] prices = new int[n][k + 2];
+        q.add(new Tuple(0, src, 0));
 
-        for(int[] row : prices) {
-            Arrays.fill(row, Integer.MAX_VALUE);
-        }
+        int[] prices = new int[n];
+        Arrays.fill(prices, Integer.MAX_VALUE);
+        prices[src] = 0;
 
-        pq.offer(new Pair(0, src, 0));
-        prices[src][0] = 0;
+        while(!q.isEmpty()) {
+            Tuple currNode = q.poll();
 
-        while(!pq.isEmpty()) {
-            Pair node = pq.poll();
+            int stops = currNode.kStops;
+            int node = currNode.node;
+            int price = currNode.price;
 
-            int price = node.price;
-            int currentNode = node.node;
-            int used = node.flights;
-
-            if(price > prices[currentNode][used]) {
+            if(stops > K) {
                 continue;
             }
 
-            if(currentNode == dst) {
-                return price;
-            }
+            for(Pair neighbour : adj.get(node)) {
+                int adjNode = neighbour.node;
+                int cost = neighbour.price;
 
-            if(used == k + 1) {
-                continue;
-            }
+                if(price + cost < prices[adjNode] && stops <= K) {
+                    prices[adjNode] = price + cost;
 
-            for(int i = 0; i < adj.get(currentNode).size(); i++) {
-
-                int[] neighbour = adj.get(currentNode).get(i);
-
-                int nextNode = neighbour[0];
-                int nextPrice = neighbour[1];
-
-                int newPrice = price + nextPrice;
-
-                if(newPrice < prices[nextNode][used + 1]) {
-
-                    prices[nextNode][used + 1] = newPrice;
-
-                    pq.offer(new Pair(newPrice, nextNode, used + 1));
+                    q.add(new Tuple(stops + 1, adjNode, price + cost));
                 }
             }
         }
 
-        return -1;
+        if(prices[dst] == Integer.MAX_VALUE) {
+            return -1;
+        }
+
+        return prices[dst];
     }
 }
