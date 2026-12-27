@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2059-minimum-operations-to-convert-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2059-minimum-operations-to-convert-number) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -527,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1765-map-of-highest-peak) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2059-minimum-operations-to-convert-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2059-minimum-operations-to-convert-number) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
