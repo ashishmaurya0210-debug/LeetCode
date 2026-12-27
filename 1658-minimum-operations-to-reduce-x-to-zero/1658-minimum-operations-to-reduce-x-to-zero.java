@@ -4,21 +4,25 @@ class Solution {
 
         int left = 0;
         int right = n - 1;
-        int ans = n + 1;
 
-        while (left < n && nums[left] <= x) {
-            x -= nums[left++];
+        int ans = Integer.MAX_VALUE;
+
+        while (left < n && x >= nums[left]) {
+            x -= nums[left];
+            left++;
         }
 
         if (x == 0) {
             ans = left;
         }
 
-        while (right >= left) {
-            x -= nums[right--];
+        while (right >= 0) {
+            x -= nums[right];
+            right--;
 
-            while (x < 0 && left > 0) {
-                x += nums[--left];
+            while (left > 0 && (x < 0 || left > right + 1)) {
+                left--;
+                x += nums[left];
             }
 
             if (x < 0) {
@@ -26,11 +30,12 @@ class Solution {
             }
 
             if (x == 0) {
-                int steps = left + (n - 1 - right);
-                ans = Math.min(ans, steps);
+                int operations = left + (n - right - 1);
+
+                ans = Math.min(ans, operations);
             }
         }
 
-        return ans == n + 1 ? -1 : ans;
+        return ans == Integer.MAX_VALUE ? -1 : ans;
     }
 }
