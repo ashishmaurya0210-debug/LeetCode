@@ -1,12 +1,12 @@
 # Write your MySQL query statement below
-select d.name as Department , e.name as Employee , e.salary
-from Employee e
+select f.name as Department , emp1.name as Employee , emp1.salary as Salary
+from Employee emp1
 join (
-    select departmentId , max(salary) as salary , d.name
-    from Employee e
+    select max(emp2.salary) as Salary , emp2.departmentId , d.name
+    from Employee emp2
     left join Department d
-    on e.departmentId = d.id
+    on emp2.departmentId = d.id
     group by departmentId 
-) d 
-on e.departmentId = d.departmentId
-and e.salary = d.salary;
+) f
+on emp1.departmentId = f.departmentId
+and emp1.salary = f.salary;
