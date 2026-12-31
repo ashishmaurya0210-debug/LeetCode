@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0338-counting-bits](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
 | [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
