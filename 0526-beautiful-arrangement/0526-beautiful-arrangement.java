@@ -13,7 +13,6 @@ class Solution {
         int count = 0;
 
         for(int i = 1; i <= n; i++) {
-
             if((mask & (1 << (i - 1))) == 0 && (i % pos == 0 || pos % i == 0)) {
                 count += helper(n, mask | (1 << (i - 1)), dp);
             }
