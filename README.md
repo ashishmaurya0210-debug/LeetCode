@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0525-contiguous-array) |
+| [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0605-can-place-flowers) |
@@ -455,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0518-coin-change-ii) |
+| [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -568,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0397-integer-replacement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0397-integer-replacement) |
+| [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Depth-First Search
 |  |
@@ -782,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0216-combination-sum-iii](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0494-target-sum) |
+| [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1058,4 +1062,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Bitmask
+|  |
+| ------- |
+| [0526-beautiful-arrangement](https://github.com/ashishmaurya0210-debug/LeetCode/tree/master/0526-beautiful-arrangement) |
 <!---LeetCode Topics End-->
